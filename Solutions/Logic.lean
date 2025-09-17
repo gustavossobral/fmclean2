@@ -9,7 +9,14 @@ variable (P Q R : Prop)
 
 theorem doubleneg_intro :
   P → ¬ ¬ P  := by
-  sorry
+  --suponha p.
+  intro p
+  --suponha ¬P.
+  intro not_p
+  --app p no ¬P.
+  apply not_p
+  --imediato.
+  exact p
 
 theorem doubleneg_elim :
   ¬ ¬ P → P  := by
